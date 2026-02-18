@@ -1,0 +1,20 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-02-17T10:00:00.000Z",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": {
+          "name": "mi-bucket"
+        },
+        "object": {
+          "key": "documentos/prueba.pdf",
+          "size": 1024
+        }
+      }
+    }
+  ]
+}
